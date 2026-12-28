@@ -1,0 +1,130 @@
+[
+ {
+  "code": "QY-6-101",
+  "name": "脉冲布袋除尘器",
+  "cat": "除尘设备",
+  "spec": "处理风量 12000 m³/h",
+  "price_fen": 1860000,
+  "on_sale": true
+ },
+ {
+  "code": "QY-6-102",
+  "name": "滤筒除尘器",
+  "cat": "除尘设备",
+  "spec": "处理风量 8000 m³/h",
+  "price_fen": 1280000,
+  "on_sale": true
+ },
+ {
+  "code": "QY-6-103",
+  "name": "旋风除尘器",
+  "cat": "除尘设备",
+  "spec": "处理风量 6000 m³/h",
+  "price_fen": 640000,
+  "on_sale": true
+ },
+ {
+  "code": "QY-6-104",
+  "name": "移动式焊烟净化器",
+  "cat": "除尘设备",
+  "spec": "吸风量 3000 m³/h",
+  "price_fen": 398000,
+  "on_sale": false
+ },
+ {
+  "code": "QY-6-105",
+  "name": "地埋式一体化污水处理器",
+  "cat": "污水设备",
+  "spec": "处理量 20 t/d",
+  "price_fen": 2450000,
+  "on_sale": true
+ },
+ {
+  "code": "QY-6-106",
+  "name": "气浮机",
+  "cat": "污水设备",
+  "spec": "处理量 15 t/h",
+  "price_fen": 1780000,
+  "on_sale": true
+ },
+ {
+  "code": "QY-6-107",
+  "name": "斜管沉淀塔",
+  "cat": "污水设备",
+  "spec": "处理量 30 t/h",
+  "price_fen": 1320000,
+  "on_sale": true
+ },
+ {
+  "code": "QY-6-108",
+  "name": "旋流曝气器",
+  "cat": "污水设备",
+  "spec": "服务面积 6 m²/台",
+  "price_fen": 216000,
+  "on_sale": true
+ },
+ {
+  "code": "QY-6-109",
+  "name": "在线浊度仪",
+  "cat": "监测仪器",
+  "spec": "量程 0~1000 NTU",
+  "price_fen": 486000,
+  "on_sale": true
+ },
+ {
+  "code": "QY-6-110",
+  "name": "在线 pH 计",
+  "cat": "监测仪器",
+  "spec": "量程 0~14 pH",
+  "price_fen": 328000,
+  "on_sale": true
+ },
+ {
+  "code": "QY-6-111",
+  "name": "超声波流量计",
+  "cat": "监测仪器",
+  "spec": "管径 DN100~DN1200",
+  "price_fen": 562000,
+  "on_sale": true
+ },
+ {
+  "code": "QY-6-112",
+  "name": "粉尘浓度探测器",
+  "cat": "监测仪器",
+  "spec": "量程 0~100 mg/m³",
+  "price_fen": 418000,
+  "on_sale": false
+ },
+ {
+  "code": "QY-6-113",
+  "name": "覆膜滤袋",
+  "cat": "耗材配件",
+  "spec": "规格 Φ130×2000 mm",
+  "price_fen": 4200,
+  "on_sale": true
+ },
+ {
+  "code": "QY-6-114",
+  "name": "褶皱滤筒",
+  "cat": "耗材配件",
+  "spec": "规格 Φ150×1000 mm",
+  "price_fen": 9800,
+  "on_sale": true
+ },
+ {
+  "code": "QY-6-115",
+  "name": "生物填料",
+  "cat": "耗材配件",
+  "spec": "比表面积 500 m²/m³",
+  "price_fen": 12600,
+  "on_sale": true
+ },
+ {
+  "code": "QY-6-116",
+  "name": "鼓风曝气盘",
+  "cat": "耗材配件",
+  "spec": "直径 260 mm",
+  "price_fen": 6500,
+  "on_sale": false
+ }
+]

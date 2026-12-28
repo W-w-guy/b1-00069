@@ -1,0 +1,20 @@
+{
+ "code": "00069",
+ "pid": "8348",
+ "scene": "qygy",
+ "scene_zh": "企业官网",
+ "type": "Visual Coding 网站开发",
+ "difficulty": "medium",
+ "difficulty_zh": "中等",
+ "rubric_count": 24,
+ "features": 10,
+ "keywords": [
+  "环保除尘设备",
+  "污水处理设备",
+  "监测仪器",
+  "粉尘滤筒",
+  "生物填料",
+  "在线浊度仪",
+  "滤袋"
+ ]
+}
